@@ -1,0 +1,11 @@
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\bin\Debug\net9.0\VOMS.Infrastructure.deps.json
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\bin\Debug\net9.0\VOMS.Infrastructure.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\bin\Debug\net9.0\VOMS.Infrastructure.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\VOMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\VOMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\VOMS.Infrastructure.AssemblyInfo.cs
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\VOMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\VOMS.Infrastructure.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\refint\VOMS.Infrastructure.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\VOMS.Infrastructure.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Infrastructure\obj\Debug\net9.0\ref\VOMS.Infrastructure.dll

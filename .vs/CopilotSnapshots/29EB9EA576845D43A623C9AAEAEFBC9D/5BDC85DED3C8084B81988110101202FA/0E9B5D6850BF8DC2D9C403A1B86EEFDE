@@ -1,0 +1,9 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+ @* (Main Dashboard - Live Overview) *@
+
+<h1>Index</h1>
+

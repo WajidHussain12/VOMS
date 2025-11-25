@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="VOMS.Application/VOMS.Application.csproj" />
+    <Project Path="VOMS.Domain/VOMS.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="VOMS.Infrastructure/VOMS.Infrastructure.csproj" />
+    <Project Path="VOMS.Persistence/VOMS.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/src/Presentation/" />
+  <Folder Name="/src/Presentation/Api/">
+    <Project Path="VOMS.API/VOMS.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Presentation/Web/">
+    <Project Path="VOMS.Web/VOMS.Web.csproj" />
+  </Folder>
+</Solution>

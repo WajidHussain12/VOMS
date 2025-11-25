@@ -1,0 +1,11 @@
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\bin\Debug\net9.0\VOMS.Persistence.deps.json
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\bin\Debug\net9.0\VOMS.Persistence.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\bin\Debug\net9.0\VOMS.Persistence.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\VOMS.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\VOMS.Persistence.AssemblyInfoInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\VOMS.Persistence.AssemblyInfo.cs
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\VOMS.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\VOMS.Persistence.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\refint\VOMS.Persistence.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\VOMS.Persistence.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Persistence\obj\Debug\net9.0\ref\VOMS.Persistence.dll

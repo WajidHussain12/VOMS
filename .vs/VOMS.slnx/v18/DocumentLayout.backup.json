@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\areas\\identity\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\areas\\identity\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\wwwroot\\css\\identitycss\\account\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\wwwroot\\css\\identitycss\\account\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\routing\\identityarearoutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\routing\\identityarearoutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\areas\\identity\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\areas\\identity\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\areas-tailwind-guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\areas-tailwind-guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\areas\\dashboard\\views\\maindashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\areas\\dashboard\\views\\maindashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|c:\\users\\wajid.hussain\\desktop\\voms\\voms\\voms.web\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{55D2C64B-3507-F7E4-03B2-8F9206923CCA}|VOMS.Web\\VOMS.Web.csproj|solutionrelative:voms.web\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 437,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.css",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\wwwroot\\css\\Identitycss\\account\\login.css",
+              "RelativeDocumentMoniker": "VOMS.Web\\wwwroot\\css\\Identitycss\\account\\login.css",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\wwwroot\\css\\Identitycss\\account\\login.css",
+              "RelativeToolTip": "VOMS.Web\\wwwroot\\css\\Identitycss\\account\\login.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T12:20:05.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Program.cs",
+              "RelativeDocumentMoniker": "VOMS.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Program.cs",
+              "RelativeToolTip": "VOMS.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:59:08.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IdentityAreaRoutes.cs",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Routing\\IdentityAreaRoutes.cs",
+              "RelativeDocumentMoniker": "VOMS.Web\\Routing\\IdentityAreaRoutes.cs",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Routing\\IdentityAreaRoutes.cs",
+              "RelativeToolTip": "VOMS.Web\\Routing\\IdentityAreaRoutes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:57:26.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "VOMS.Web\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "VOMS.Web\\Areas\\Identity\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:55:24.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VOMS.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VOMS.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T11:53:01.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "VOMS.Web\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "VOMS.Web\\Areas\\Identity\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T11:52:31.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AREAS-TAILWIND-GUIDE.md",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\AREAS-TAILWIND-GUIDE.md",
+              "RelativeDocumentMoniker": "VOMS.Web\\AREAS-TAILWIND-GUIDE.md",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\AREAS-TAILWIND-GUIDE.md",
+              "RelativeToolTip": "VOMS.Web\\AREAS-TAILWIND-GUIDE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8BAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-25T11:41:34.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Dashboard\\Views\\MainDashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "VOMS.Web\\Areas\\Dashboard\\Views\\MainDashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Dashboard\\Views\\MainDashboard\\Index.cshtml",
+              "RelativeToolTip": "VOMS.Web\\Areas\\Dashboard\\Views\\MainDashboard\\Index.cshtml",
+              "ViewState": "AgIAABIBAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T11:40:35.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "VOMS.Web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "VOMS.Web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T11:39:34.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "VOMS.Web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "VOMS.Web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:38:21.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "tailwind.config.js",
+              "DocumentMoniker": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\tailwind.config.js",
+              "RelativeDocumentMoniker": "VOMS.Web\\tailwind.config.js",
+              "ToolTip": "C:\\Users\\WAJID.HUSSAIN\\Desktop\\VOMS\\VOMS\\VOMS.Web\\tailwind.config.js",
+              "RelativeToolTip": "VOMS.Web\\tailwind.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-25T11:38:10.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

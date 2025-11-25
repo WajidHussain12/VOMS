@@ -1,0 +1,315 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
+build_property.RootNamespace = VOMS.Web
+build_property.RootNamespace = VOMS.Web
+build_property.ProjectDir = C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/LinkedRoutes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTGlua2VkUm91dGVzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/LinkedRoutes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTGlua2VkUm91dGVzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/LinkedRoutes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTGlua2VkUm91dGVzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/LinkedRoutes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTGlua2VkUm91dGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Locations/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTG9jYXRpb25zXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Locations/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTG9jYXRpb25zXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Locations/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTG9jYXRpb25zXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Locations/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTG9jYXRpb25zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Routes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm91dGVzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Routes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm91dGVzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Routes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm91dGVzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Routes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm91dGVzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Routes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUm91dGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Settings/Alarms.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2V0dGluZ3NcQWxhcm1zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Settings/General.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2V0dGluZ3NcR2VuZXJhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Settings/Integration.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2V0dGluZ3NcSW50ZWdyYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/Settings/Notifications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU2V0dGluZ3NcTm90aWZpY2F0aW9ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/TargetTimes/BulkEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVGFyZ2V0VGltZXNcQnVsa0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/TargetTimes/History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVGFyZ2V0VGltZXNcSGlzdG9yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/TargetTimes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVGFyZ2V0VGltZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Admin/Views/TargetTimes/Upload.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVGFyZ2V0VGltZXNcVXBsb2FkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/Alarms/Acknowledge.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXEFsYXJtc1xBY2tub3dsZWRnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/Alarms/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXEFsYXJtc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/Alarms/History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXEFsYXJtc1xIaXN0b3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/Alarms/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXEFsYXJtc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/ArrivalsBoard/HubSchedule.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXEFycml2YWxzQm9hcmRcSHViU2NoZWR1bGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/ArrivalsBoard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXEFycml2YWxzQm9hcmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/MainDashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXE1haW5EYXNoYm9hcmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/VehicleTracking/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXFZlaGljbGVUcmFja2luZ1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/VehicleTracking/Map.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXFZlaGljbGVUcmFja2luZ1xNYXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Dashboard/Views/VehicleTracking/Timeline.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGFzaGJvYXJkXFZpZXdzXFZlaGljbGVUcmFja2luZ1xUaW1lbGluZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Account/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Account/ForgotPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxGb3Jnb3RQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Account/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Profile/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcUHJvZmlsZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Profile/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcUHJvZmlsZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Identity/Views/Profile/Notifications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcUHJvZmlsZVxOb3RpZmljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/LiveTracking/Control.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xMaXZlVHJhY2tpbmdcQ29udHJvbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/LiveTracking/Monitoring.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xMaXZlVHJhY2tpbmdcTW9uaXRvcmluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Routes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xSb3V0ZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Routes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xSb3V0ZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Routes/Performance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xSb3V0ZXNcUGVyZm9ybWFuY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Trips/Active.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xUcmlwc1xBY3RpdmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Trips/Completed.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xUcmlwc1xDb21wbGV0ZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Trips/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xUcmlwc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Trips/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xUcmlwc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Vehicles/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xWZWhpY2xlc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Vehicles/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xWZWhpY2xlc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Operations/Views/Vehicles/Status.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcT3BlcmF0aW9uc1xWaWV3c1xWZWhpY2xlc1xTdGF0dXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Alarms/Resolution.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xBbGFybXNcUmVzb2x1dGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Alarms/Summary.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xBbGFybXNcU3VtbWFyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Alarms/Trends.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xBbGFybXNcVHJlbmRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Performance/DriverPerformance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xQZXJmb3JtYW5jZVxEcml2ZXJQZXJmb3JtYW5jZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Performance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xQZXJmb3JtYW5jZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Performance/Overview.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xQZXJmb3JtYW5jZVxPdmVydmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Performance/RoutePerformance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xQZXJmb3JtYW5jZVxSb3V0ZVBlcmZvcm1hbmNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/Performance/VehicleUtilization.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xQZXJmb3JtYW5jZVxWZWhpY2xlVXRpbGl6YXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/SLA/Compliance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xTTEFcQ29tcGxpYW5jZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/SLA/DelayAnalysis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xTTEFcRGVsYXlBbmFseXNpcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Areas/Reports/Views/SLA/OnTimePerformance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcUmVwb3J0c1xWaWV3c1xTTEFcT25UaW1lUGVyZm9ybWFuY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/WAJID.HUSSAIN/Desktop/VOMS/VOMS/VOMS.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

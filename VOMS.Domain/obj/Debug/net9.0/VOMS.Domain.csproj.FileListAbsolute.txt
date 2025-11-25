@@ -1,0 +1,11 @@
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\bin\Debug\net9.0\VOMS.Domain.deps.json
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\bin\Debug\net9.0\VOMS.Domain.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\bin\Debug\net9.0\VOMS.Domain.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\VOMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\VOMS.Domain.AssemblyInfoInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\VOMS.Domain.AssemblyInfo.cs
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\VOMS.Domain.csproj.CoreCompileInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\VOMS.Domain.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\refint\VOMS.Domain.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\VOMS.Domain.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Domain\obj\Debug\net9.0\ref\VOMS.Domain.dll

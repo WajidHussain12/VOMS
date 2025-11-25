@@ -1,0 +1,11 @@
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\bin\Debug\net9.0\VOMS.Application.deps.json
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\bin\Debug\net9.0\VOMS.Application.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\bin\Debug\net9.0\VOMS.Application.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\VOMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\VOMS.Application.AssemblyInfoInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\VOMS.Application.AssemblyInfo.cs
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\VOMS.Application.csproj.CoreCompileInputs.cache
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\VOMS.Application.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\refint\VOMS.Application.dll
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\VOMS.Application.pdb
+C:\Users\WAJID.HUSSAIN\Desktop\VOMS\VOMS\VOMS.Application\obj\Debug\net9.0\ref\VOMS.Application.dll
